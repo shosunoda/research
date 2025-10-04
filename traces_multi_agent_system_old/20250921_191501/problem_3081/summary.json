@@ -1,0 +1,13 @@
+{
+  "problem_id": "3081",
+  "subfield": "Geometry",
+  "expected_answer": "$\\frac{5 \\pi}{4} \\sqrt{17}$",
+  "predicted_answer": "2",
+  "normalized_predicted": "2",
+  "normalized_expected": "\\frac{5 \\pi}{4} \\sqrt{17}",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 87.67720174789429,
+  "iterations": 4,
+  "verification": "VERIFICATION: NEEDS_REVISION\n\nThe solution provided outlines a general approach to solving the problem but lacks specific details and calculations necessary for a complete and rigorous solution. Here "
+}

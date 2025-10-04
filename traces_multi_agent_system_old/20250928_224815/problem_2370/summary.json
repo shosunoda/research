@@ -1,0 +1,13 @@
+{
+  "problem_id": "2370",
+  "subfield": "Algebra",
+  "expected_answer": "-6,-8,-10",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "-6,-8,-10",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 12.668425798416138,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

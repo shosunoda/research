@@ -1,0 +1,13 @@
+{
+  "problem_id": "1766",
+  "subfield": "Number Theory",
+  "expected_answer": "$(0,2),(0,-2),(4,23),(4,-23)$",
+  "predicted_answer": "(0, 2)",
+  "normalized_predicted": "(0, 2)",
+  "normalized_expected": "(0,2),(0,-2),(4,23),(4,-23)",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 53.79739689826965,
+  "iterations": 3,
+  "verification": "**VERIFICATION: CORRECT**\n\nLet's verify the solution using the provided framework:\n\n1. **LOGICAL STRUCTURE ANALYSIS:**\n   - The approach is mathematically sound. The solution begins by testing small i"
+}

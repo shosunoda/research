@@ -1,0 +1,13 @@
+{
+  "problem_id": "1766",
+  "subfield": "Number Theory",
+  "expected_answer": "$(0,2),(0,-2),(4,23),(4,-23)$",
+  "predicted_answer": "(0, 2)",
+  "normalized_predicted": "(0, 2)",
+  "normalized_expected": "(0,2),(0,-2),(4,23),(4,-23)",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 66.74584603309631,
+  "iterations": 3,
+  "verification": "The solution provided is quite thorough and follows a logical progression to determine the integer pairs \\((x, y)\\) that satisfy the equation \\(1 + 2^x + 2^{2x+1} = y^2\\).\n\n### Verification Steps:\n\n1."
+}

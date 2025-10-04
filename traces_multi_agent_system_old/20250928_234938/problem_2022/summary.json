@@ -1,0 +1,13 @@
+{
+  "problem_id": "2022",
+  "subfield": "Number Theory",
+  "expected_answer": "7",
+  "predicted_answer": "4",
+  "normalized_predicted": "4",
+  "normalized_expected": "7",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 56.813405990600586,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nUpon reviewing the solution, there are several issues that need to be addressed to ensure mathematical rigor and completeness.\n\n1. **Logical Structure Analysis:**\n   "
+}

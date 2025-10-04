@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 12.678934097290039,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

@@ -1,0 +1,13 @@
+{
+  "problem_id": "1737",
+  "subfield": "Number Theory",
+  "expected_answer": "$(6,3),(9,3),(9,5),(54,5)$",
+  "predicted_answer": "No solutions",
+  "normalized_predicted": "no solutions",
+  "normalized_expected": "(6,3),(9,3),(9,5),(54,5)",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 16.885706901550293,
+  "iterations": 1,
+  "verification": "The solution provided attempts to solve the equation \n\n\\[\nm^2 + 2 \\cdot 3^n = m(2^{n+1} - 1)\n\\]\n\nby treating it as a quadratic in \\(m\\) and analyzing the discriminant to determine when \\(m\\) is an int"
+}

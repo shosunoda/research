@@ -1,0 +1,13 @@
+{
+  "problem_id": "2037",
+  "subfield": "Combinatorics",
+  "expected_answer": "100",
+  "predicted_answer": "200",
+  "normalized_predicted": "200",
+  "normalized_expected": "100",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 25.41936993598938,
+  "iterations": 1,
+  "verification": "The solution provided is logically sound and mathematically correct. Let's verify each step to ensure completeness and correctness:\n\n1. **Understanding the Knight's Movement**: The description of the "
+}

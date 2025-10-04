@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "1",
+  "normalized_predicted": "1",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 81.90385103225708,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nThe proposed solution attempts to solve the problem by dividing the \\(100 \\times 100\\) chessboard into \\(4 \\times 4\\) blocks and placing kings in a specific pattern w"
+}

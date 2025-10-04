@@ -1,0 +1,13 @@
+{
+  "problem_id": "3045",
+  "subfield": "Number Theory",
+  "expected_answer": "35",
+  "predicted_answer": "35",
+  "normalized_predicted": "35",
+  "normalized_expected": "35",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 12.349884271621704,
+  "iterations": 1,
+  "verification": "The solution provided is logically consistent and mathematically correct. Let's verify each step:\n\n1. **Understanding the Condition for Two Digits**: \n   - The condition \\( b \\leq T < b^2 \\) is correc"
+}

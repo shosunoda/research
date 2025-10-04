@@ -1,0 +1,13 @@
+{
+  "problem_id": "2040",
+  "subfield": "Combinatorics",
+  "expected_answer": "$k\\left(4 k^{2}+k-1\\right) / 2$",
+  "predicted_answer": "\\(2k \\times (2k - 1)\\)",
+  "normalized_predicted": "\\(2k \\times (2k - 1)\\)",
+  "normalized_expected": "k\\left(4 k^{2}+k-1\\right) / 2",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 19.461307048797607,
+  "iterations": 1,
+  "verification": "**VERIFICATION: CORRECT**\n\nLet's go through the solution using the verification framework:\n\n1. **LOGICAL STRUCTURE ANALYSIS:**\n   - The approach is mathematically sound. The problem is correctly model"
+}

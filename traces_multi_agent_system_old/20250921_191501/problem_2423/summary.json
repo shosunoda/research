@@ -1,0 +1,13 @@
+{
+  "problem_id": "2423",
+  "subfield": "Geometry",
+  "expected_answer": "1,3,9,11",
+  "predicted_answer": "3, 9, 11",
+  "normalized_predicted": "3, 9, 11",
+  "normalized_expected": "1,3,9,11",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 18.89435076713562,
+  "iterations": 1,
+  "verification": "Let's verify the solution step by step.\n\n### Step 1: Calculate the Distances Between Points\n\nThe distances between the points are calculated correctly:\n\n1. **Distance \\( AB \\):**\n\n   \\[\n   AB = \\sqrt{"
+}

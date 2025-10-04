@@ -1,0 +1,13 @@
+{
+  "problem_id": "2952",
+  "subfield": "Combinatorics",
+  "expected_answer": "100337",
+  "predicted_answer": "231373171979",
+  "normalized_predicted": "231373171979",
+  "normalized_expected": "100337",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 13.36192011833191,
+  "iterations": 1,
+  "verification": "The solution provided is well-structured and logically consistent. Let's verify each step to ensure correctness:\n\n1. **Understanding the Problem**: The problem is correctly understood. We need to find"
+}

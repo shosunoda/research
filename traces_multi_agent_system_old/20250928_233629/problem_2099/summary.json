@@ -1,0 +1,13 @@
+{
+  "problem_id": "2099",
+  "subfield": "Geometry",
+  "expected_answer": "$90^{\\circ}$,$60^{\\circ}$",
+  "predicted_answer": "90\u00b0",
+  "normalized_predicted": "90\u00b0",
+  "normalized_expected": "90^{\\circ},60^{\\circ}",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 97.31402516365051,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nUpon reviewing the provided solution, there are several issues that need to be addressed to ensure mathematical rigor and correctness.\n\n1. **Logical Structure Analysi"
+}

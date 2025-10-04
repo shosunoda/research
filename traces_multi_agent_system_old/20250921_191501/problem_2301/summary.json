@@ -1,0 +1,13 @@
+{
+  "problem_id": "2301",
+  "subfield": "Number Theory",
+  "expected_answer": "1,2,5,8,9",
+  "predicted_answer": "1, 8, 9",
+  "normalized_predicted": "1, 8, 9",
+  "normalized_expected": "1,2,5,8,9",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 38.437520027160645,
+  "iterations": 2,
+  "verification": "Let's verify the solution step by step:\n\n### Step 1: Intersection of the Parabola and Circle\n\nThe substitution and simplification steps are correct:\n\n\\[\nx^2 + \\left(\\frac{x^2}{k} - 5\\right)^2 = 25\n\\]\n"
+}

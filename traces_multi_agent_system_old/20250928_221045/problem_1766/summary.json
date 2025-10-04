@@ -1,0 +1,13 @@
+{
+  "problem_id": "1766",
+  "subfield": "Number Theory",
+  "expected_answer": "$(0,2),(0,-2),(4,23),(4,-23)$",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "(0,2),(0,-2),(4,23),(4,-23)",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 14.677897930145264,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

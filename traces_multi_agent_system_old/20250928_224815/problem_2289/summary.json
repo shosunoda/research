@@ -1,0 +1,13 @@
+{
+  "problem_id": "2289",
+  "subfield": "Algebra",
+  "expected_answer": "$\\frac{1}{6} \\pi, \\frac{5}{6} \\pi, \\frac{1}{4} \\pi, \\frac{3}{4} \\pi$",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "\\frac{1}{6} \\pi, \\frac{5}{6} \\pi, \\frac{1}{4} \\pi, \\frac{3}{4} \\pi",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 15.47973084449768,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

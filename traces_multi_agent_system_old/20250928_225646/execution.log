@@ -1,0 +1,12 @@
+2025-09-28 22:56:46,873 - INFO - [problem_start] evaluator: {
+  "problem_id": "1724",
+  "problem_preview": "2500 chess kings have to be placed on a $100 \\times 100$ chessboard so that\n\n(i) no king can capture any other one (i.e. no two kings are placed in two squares sharing a common vertex);\n\n(ii) each row"
+}
+2025-09-28 22:56:46,874 - INFO - [agent_start] problem_solver: {
+  "iteration": 0,
+  "needs_revision": false
+}
+2025-09-28 22:56:46,874 - INFO - [llm_call] problem_solver: {
+  "prompt_preview": "2500 chess kings have to be placed on a $100 \\times 100$ chessboard so that\n\n(i) no king can capture any other one (i.e. no two kings are placed in two squares sharing a common vertex);\n\n(ii) each row",
+  "has_revision_context": false
+}

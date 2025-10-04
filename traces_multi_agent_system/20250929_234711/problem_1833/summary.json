@@ -1,0 +1,13 @@
+{
+  "problem_id": "1833",
+  "subfield": "Number Theory",
+  "expected_answer": "$(3,2)$",
+  "predicted_answer": "(3, 2)",
+  "normalized_predicted": "(3, 2)",
+  "normalized_expected": "(3,2)",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 44.5921950340271,
+  "iterations": 1,
+  "verification": "Let's verify the solution step by step:\n\n### Step 1: Simplification and Setup\n\nThe problem requires finding pairs \\((p, q)\\) of prime numbers with \\(p > q\\) such that:\n\n\\[\nE = \\frac{(p+q)^{p+q}(p-q)^{"
+}

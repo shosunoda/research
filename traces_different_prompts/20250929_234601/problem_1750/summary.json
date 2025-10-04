@@ -1,0 +1,13 @@
+{
+  "problem_id": "1750",
+  "subfield": "Combinatorics",
+  "expected_answer": "$1003$",
+  "predicted_answer": "1003",
+  "normalized_predicted": "1003",
+  "normalized_expected": "1003",
+  "is_correct": true,
+  "confidence": 0.4,
+  "solve_time": 123.05459713935852,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nUpon reviewing the solution, there are several issues and gaps that need to be addressed:\n\n1. **Logical Structure Analysis:**\n   - The solution claims that connecting"
+}

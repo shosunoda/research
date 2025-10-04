@@ -1,0 +1,13 @@
+{
+  "problem_id": "1750",
+  "subfield": "Combinatorics",
+  "expected_answer": "$1003$",
+  "predicted_answer": "334001",
+  "normalized_predicted": "334001",
+  "normalized_expected": "1003",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 93.01118016242981,
+  "iterations": 4,
+  "verification": "The solution provided attempts to solve the problem of finding the maximum number of isosceles triangles with two odd sides in a triangulation of a regular 2006-gon. Let's verify the solution step by "
+}

@@ -1,0 +1,81 @@
+{
+  "system_type": "advanced_multi_agent",
+  "accuracy": 0.0,
+  "correct": 0,
+  "total": 5,
+  "average_confidence": 0.55,
+  "average_time": 191.77147016525268,
+  "average_iterations": 0.0,
+  "subfield_stats": {
+    "Combinatorics": {
+      "correct": 0,
+      "total": 2
+    },
+    "Number Theory": {
+      "correct": 0,
+      "total": 3
+    }
+  },
+  "detailed_results": [
+    {
+      "problem_id": "1724",
+      "subfield": "Combinatorics",
+      "expected_answer": "2",
+      "predicted_answer": "",
+      "is_correct": false,
+      "confidence": 0.85,
+      "solve_time": 83.61771273612976,
+      "iterations": 0,
+      "synthesized_solution": "",
+      "feedback_report": ""
+    },
+    {
+      "problem_id": "1737",
+      "subfield": "Number Theory",
+      "expected_answer": "$(6,3),(9,3),(9,5),(54,5)$",
+      "predicted_answer": "",
+      "is_correct": false,
+      "confidence": 0.95,
+      "solve_time": 138.8079071044922,
+      "iterations": 0,
+      "synthesized_solution": "",
+      "feedback_report": ""
+    },
+    {
+      "problem_id": "1750",
+      "subfield": "Combinatorics",
+      "expected_answer": "$1003$",
+      "predicted_answer": "",
+      "is_correct": false,
+      "confidence": 0.0,
+      "solve_time": 319.46202206611633,
+      "iterations": 0,
+      "synthesized_solution": "",
+      "feedback_report": ""
+    },
+    {
+      "problem_id": "1766",
+      "subfield": "Number Theory",
+      "expected_answer": "$(0,2),(0,-2),(4,23),(4,-23)$",
+      "predicted_answer": "",
+      "is_correct": false,
+      "confidence": 0.95,
+      "solve_time": 103.53880596160889,
+      "iterations": 0,
+      "synthesized_solution": "",
+      "feedback_report": ""
+    },
+    {
+      "problem_id": "1833",
+      "subfield": "Number Theory",
+      "expected_answer": "$(3,2)$",
+      "predicted_answer": "",
+      "is_correct": false,
+      "confidence": 0.0,
+      "solve_time": 313.43090295791626,
+      "iterations": 0,
+      "synthesized_solution": "",
+      "feedback_report": ""
+    }
+  ]
+}

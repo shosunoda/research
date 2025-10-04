@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "1",
+  "normalized_predicted": "1",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 77.22142601013184,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nThe solution provided attempts to construct a pattern for placing 2500 kings on a \\(100 \\times 100\\) chessboard, but there are significant issues that need to be addr"
+}

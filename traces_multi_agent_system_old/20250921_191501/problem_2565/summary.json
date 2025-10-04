@@ -1,0 +1,13 @@
+{
+  "problem_id": "2565",
+  "subfield": "Algebra",
+  "expected_answer": "$\\frac{a b}{2}$",
+  "predicted_answer": "q",
+  "normalized_predicted": "q",
+  "normalized_expected": "\\frac{a b}{2}",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 64.26336812973022,
+  "iterations": 4,
+  "verification": "The solution provided is a detailed analysis of the integer solutions for the given quadratic equations. Let's verify each part of the solution:\n\n1. **Equation 1: \\(x^2 + 5x + 6 = 0\\)**\n   - The discr"
+}

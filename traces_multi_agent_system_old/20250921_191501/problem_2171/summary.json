@@ -1,0 +1,13 @@
+{
+  "problem_id": "2171",
+  "subfield": "Algebra",
+  "expected_answer": "$f(x)=x,f(x)=-x$",
+  "predicted_answer": "\\( f(x) = x \\) and \\( f(x) = -x \\)",
+  "normalized_predicted": "\\( f(x) = x \\) and \\( f(x) = -x \\)",
+  "normalized_expected": "f(x)=x,f(x)=-x",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 16.493056058883667,
+  "iterations": 1,
+  "verification": "The solution provided is a thorough and well-structured approach to solving the functional equation \\( f(x f(x) + y) = f(y) + x^2 \\) for all functions \\( f: \\mathbb{Q} \\rightarrow \\mathbb{Q} \\).\n\n### "
+}

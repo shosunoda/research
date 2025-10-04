@@ -1,0 +1,13 @@
+{
+  "problem_id": "2409",
+  "subfield": "Geometry",
+  "expected_answer": "222",
+  "predicted_answer": "0",
+  "normalized_predicted": "0",
+  "normalized_expected": "222",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 96.9335880279541,
+  "iterations": 4,
+  "verification": "The solution provided attempts to solve the problem by determining when the expression \\( BC^2 = 8n^3 + 28n^2 + 40n + 16 \\) is a perfect square. However, there are several issues and gaps in the reaso"
+}

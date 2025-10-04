@@ -1,0 +1,13 @@
+{
+  "problem_id": "2099",
+  "subfield": "Geometry",
+  "expected_answer": "$90^{\\circ}$,$60^{\\circ}$",
+  "predicted_answer": "90^\\circ",
+  "normalized_predicted": "90^\\circ",
+  "normalized_expected": "90^{\\circ},60^{\\circ}",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 82.85977292060852,
+  "iterations": 4,
+  "verification": "Let's verify the solution step by step:\n\n### Step 1: Understand the Geometry\nThe problem involves an isosceles triangle \\( \\triangle ABC \\) with \\( AB = AC \\). The angle bisectors of \\( \\angle A \\) an"
+}

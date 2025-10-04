@@ -1,0 +1,13 @@
+{
+  "problem_id": "2022",
+  "subfield": "Number Theory",
+  "expected_answer": "7",
+  "predicted_answer": "5",
+  "normalized_predicted": "5",
+  "normalized_expected": "7",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 14.563748836517334,
+  "iterations": 1,
+  "verification": "The solution provided attempts to solve the problem by checking small values of \\( n \\) and analyzing the divisibility condition. Let's verify the solution step-by-step:\n\n### Step 1: Understanding the"
+}

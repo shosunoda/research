@@ -1,0 +1,13 @@
+{
+  "problem_id": "2075",
+  "subfield": "Number Theory",
+  "expected_answer": "$f(n)=n$",
+  "predicted_answer": "\\( f(n) = n \\)",
+  "normalized_predicted": "\\( f(n) = n \\)",
+  "normalized_expected": "f(n)=n",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 30.22840905189514,
+  "iterations": 2,
+  "verification": "**VERIFICATION: CORRECT**\n\nLet's verify the solution using the provided framework:\n\n1. **LOGICAL STRUCTURE ANALYSIS:**\n   - The approach is mathematically sound. The solution begins by analyzing the d"
+}

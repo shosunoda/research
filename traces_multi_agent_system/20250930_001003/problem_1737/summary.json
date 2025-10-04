@@ -1,0 +1,13 @@
+{
+  "problem_id": "1737",
+  "subfield": "Number Theory",
+  "expected_answer": "$(6,3),(9,3),(9,5),(54,5)$",
+  "predicted_answer": "No solutions",
+  "normalized_predicted": "no solutions",
+  "normalized_expected": "(6,3),(9,3),(9,5),(54,5)",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 117.56831312179565,
+  "iterations": 4,
+  "verification": "The solution provided attempts to solve the problem by analyzing the discriminant of the quadratic equation in \\(m\\). Let's verify the correctness and completeness of the solution.\n\n1. **Reformulation"
+}

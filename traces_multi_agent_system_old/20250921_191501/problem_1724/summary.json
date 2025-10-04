@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "\\(16^{625}\\)",
+  "normalized_predicted": "\\(16^{625}\\)",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 52.38855695724487,
+  "iterations": 3,
+  "verification": "The solution provided for the problem of placing 2500 kings on a \\(100 \\times 100\\) chessboard is well-structured and logically sound. Let's verify each step:\n\n### Step 1: Understanding the Constraint"
+}

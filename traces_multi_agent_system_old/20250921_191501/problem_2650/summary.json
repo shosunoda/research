@@ -1,0 +1,13 @@
+{
+  "problem_id": "2650",
+  "subfield": "Geometry",
+  "expected_answer": "40",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "40",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 5.968687057495117,
+  "iterations": 1,
+  "verification": "ERROR: Error in verifier: Error code: 429 - {'error': {'message': 'Rate limit reached for gpt-4o in organization org-IgoOsVidQFS3Wwhkvlh3UGtD on tokens per min (TPM): Limit 30000, Used 30000, Requeste"
+}

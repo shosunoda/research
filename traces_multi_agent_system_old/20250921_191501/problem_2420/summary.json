@@ -1,0 +1,13 @@
+{
+  "problem_id": "2420",
+  "subfield": "Algebra",
+  "expected_answer": "$2,-1,-18$",
+  "predicted_answer": "2, -1, -18",
+  "normalized_predicted": "2, -1, -18",
+  "normalized_expected": "2,-1,-18",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 10.077788829803467,
+  "iterations": 1,
+  "verification": "Let's verify the solution step by step to ensure mathematical correctness and logical consistency.\n\n### Step 1: Expand the first equation\n\nThe given equation is:\n\n\\[\ny = a(x-2)(x+4)\n\\]\n\nExpanding the "
+}

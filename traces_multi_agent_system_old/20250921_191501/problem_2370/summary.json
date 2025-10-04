@@ -1,0 +1,13 @@
+{
+  "problem_id": "2370",
+  "subfield": "Algebra",
+  "expected_answer": "-6,-8,-10",
+  "predicted_answer": "-8, -6",
+  "normalized_predicted": "-8, -6",
+  "normalized_expected": "-6,-8,-10",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 13.031875848770142,
+  "iterations": 1,
+  "verification": "The solution provided is mostly correct, but let's verify each step carefully to ensure mathematical rigor and completeness.\n\n### Step 1: Simplification\nThe simplification of the right-hand side is co"
+}

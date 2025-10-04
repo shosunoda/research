@@ -1,0 +1,13 @@
+{
+  "problem_id": "2022",
+  "subfield": "Number Theory",
+  "expected_answer": "7",
+  "predicted_answer": "6",
+  "normalized_predicted": "6",
+  "normalized_expected": "7",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 87.3272819519043,
+  "iterations": 4,
+  "verification": "The solution provided attempts to solve the problem by analyzing small values of \\( n \\) and then generalizing for larger \\( n \\). Let's verify each step:\n\n### Step 1: Understand the Problem\n\nThe prob"
+}

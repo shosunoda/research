@@ -1,0 +1,13 @@
+{
+  "problem_id": "3092",
+  "subfield": "Combinatorics",
+  "expected_answer": "12",
+  "predicted_answer": "12",
+  "normalized_predicted": "12",
+  "normalized_expected": "12",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 14.374365091323853,
+  "iterations": 1,
+  "verification": "Let's verify the solution step by step:\n\n### Step 1: Prime Factorization of \\( N \\)\n\nThe solution correctly factorizes \\( 20 \\) as \\( 2^2 \\cdot 5^1 \\) and raises it to the 4th power to get \\( 20^4 = 2"
+}

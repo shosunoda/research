@@ -1,0 +1,13 @@
+{
+  "problem_id": "2075",
+  "subfield": "Number Theory",
+  "expected_answer": "$f(n)=n$",
+  "predicted_answer": "\\( f(n) = n + c \\) for some constant \\( c \\in \\mathbb{Z}_{>0} \\)",
+  "normalized_predicted": "\\( f(n) = n + c \\) for some constant \\( c \\in \\mathbb{z}_{>0} \\)",
+  "normalized_expected": "f(n)=n",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 23.05883002281189,
+  "iterations": 1,
+  "verification": "The solution provided attempts to find all functions \\( f: \\mathbb{Z}_{>0} \\rightarrow \\mathbb{Z}_{>0} \\) such that the divisibility condition\n\n\\[\nm^2 + f(n) \\mid m f(m) + n\n\\]\n\nholds for all positive"
+}

@@ -1,0 +1,13 @@
+{
+  "problem_id": "1833",
+  "subfield": "Number Theory",
+  "expected_answer": "$(3,2)$",
+  "predicted_answer": "(3, 2)",
+  "normalized_predicted": "(3, 2)",
+  "normalized_expected": "(3,2)",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 18.061408042907715,
+  "iterations": 1,
+  "verification": "The solution provided attempts to find all pairs \\((p, q)\\) of prime numbers with \\(p > q\\) such that the expression\n\n\\[\nE = \\frac{(p+q)^{p+q}(p-q)^{p-q} - 1}{(p+q)^{p-q}(p-q)^{p+q} - 1}\n\\]\n\nis an int"
+}

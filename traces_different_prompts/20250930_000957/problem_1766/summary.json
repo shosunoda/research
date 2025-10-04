@@ -1,0 +1,13 @@
+{
+  "problem_id": "1766",
+  "subfield": "Number Theory",
+  "expected_answer": "$(0,2),(0,-2),(4,23),(4,-23)$",
+  "predicted_answer": "(0, 2)",
+  "normalized_predicted": "(0, 2)",
+  "normalized_expected": "(0,2),(0,-2),(4,23),(4,-23)",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 125.92462706565857,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nUpon reviewing the provided solution, I have identified several areas that require further attention and revision. Let's go through the verification framework to pinp"
+}

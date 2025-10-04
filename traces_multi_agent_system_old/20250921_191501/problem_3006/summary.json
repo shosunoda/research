@@ -1,0 +1,13 @@
+{
+  "problem_id": "3006",
+  "subfield": "Geometry",
+  "expected_answer": "$\\frac{5 \\sqrt{2}}{2}$",
+  "predicted_answer": "1",
+  "normalized_predicted": "1",
+  "normalized_expected": "\\frac{5 \\sqrt{2}}{2}",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 83.74430584907532,
+  "iterations": 4,
+  "verification": "VERIFICATION: NEEDS_REVISION\n\nThe provided solution attempts to solve the problem using vector methods and coordinate geometry, but it contains several issues that need to be addressed:\n\n1. **Coordina"
+}

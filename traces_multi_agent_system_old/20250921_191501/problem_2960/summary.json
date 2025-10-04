@@ -1,0 +1,13 @@
+{
+  "problem_id": "2960",
+  "subfield": "Number Theory",
+  "expected_answer": "7",
+  "predicted_answer": "7",
+  "normalized_predicted": "7",
+  "normalized_expected": "7",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 18.68605613708496,
+  "iterations": 1,
+  "verification": "The solution provided is thorough and follows a logical sequence to solve the problem. Let's verify each step:\n\n### Step 1: Determine the range of integers whose squares lie between 100 and 400.\n\n- Th"
+}

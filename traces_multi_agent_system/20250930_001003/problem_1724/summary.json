@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "\\(4^{2500}\\)",
+  "normalized_predicted": "\\(4^{2500}\\)",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 104.62689590454102,
+  "iterations": 4,
+  "verification": "The solution provided outlines a method to place 2500 kings on a \\(100 \\times 100\\) chessboard while satisfying the given constraints. Let's verify the solution step by step:\n\n### Verification of Cons"
+}

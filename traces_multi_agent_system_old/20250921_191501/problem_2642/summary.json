@@ -1,0 +1,13 @@
+{
+  "problem_id": "2642",
+  "subfield": "Algebra",
+  "expected_answer": "$\\frac{43}{48}$",
+  "predicted_answer": "4",
+  "normalized_predicted": "4",
+  "normalized_expected": "\\frac{43}{48}",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 82.90686678886414,
+  "iterations": 4,
+  "verification": "The solution provided attempts to solve the system of equations by introducing variables \\( a = \\log_x y \\) and \\( b = \\log_y x \\), and then solving the resulting linear equations. However, the soluti"
+}

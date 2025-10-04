@@ -1,0 +1,13 @@
+{
+  "problem_id": "2970",
+  "subfield": "Number Theory",
+  "expected_answer": "10",
+  "predicted_answer": "10",
+  "normalized_predicted": "10",
+  "normalized_expected": "10",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 13.23743987083435,
+  "iterations": 1,
+  "verification": "The solution provided is thorough and follows a logical sequence to solve the problem. Let's verify each step:\n\n1. **Calculation of \\( K \\):** \n   - The sum of the digits of \\( T = 98721 \\) is correct"
+}

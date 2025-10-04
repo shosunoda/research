@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "1",
+  "normalized_predicted": "1",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 101.34431982040405,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nUpon reviewing the proposed solution, there are several issues that need to be addressed to ensure the solution is mathematically sound and complete.\n\n1. **LOGICAL ST"
+}

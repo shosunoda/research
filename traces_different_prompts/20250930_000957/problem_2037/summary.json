@@ -1,0 +1,13 @@
+{
+  "problem_id": "2037",
+  "subfield": "Combinatorics",
+  "expected_answer": "100",
+  "predicted_answer": "200",
+  "normalized_predicted": "200",
+  "normalized_expected": "100",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 19.45889401435852,
+  "iterations": 1,
+  "verification": "**VERIFICATION: CORRECT**\n\nLet's analyze the solution using the verification framework:\n\n1. **LOGICAL STRUCTURE ANALYSIS:**\n   - The approach is mathematically sound. The solution correctly identifies"
+}

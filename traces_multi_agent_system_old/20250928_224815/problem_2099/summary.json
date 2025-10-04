@@ -1,0 +1,13 @@
+{
+  "problem_id": "2099",
+  "subfield": "Geometry",
+  "expected_answer": "$90^{\\circ}$,$60^{\\circ}$",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "90^{\\circ},60^{\\circ}",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 17.038361072540283,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

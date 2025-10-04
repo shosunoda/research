@@ -1,0 +1,13 @@
+{
+  "problem_id": "3020",
+  "subfield": "Combinatorics",
+  "expected_answer": "1",
+  "predicted_answer": "1",
+  "normalized_predicted": "1",
+  "normalized_expected": "1",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 12.230491876602173,
+  "iterations": 1,
+  "verification": "The solution provided is correct and logically consistent. Let's verify each step:\n\n1. **Composition of the Deck Without Clubs**: \n   - A standard deck has 52 cards, with 13 cards in each of the 4 sui"
+}

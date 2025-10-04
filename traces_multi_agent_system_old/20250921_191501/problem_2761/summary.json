@@ -1,0 +1,13 @@
+{
+  "problem_id": "2761",
+  "subfield": "Geometry",
+  "expected_answer": "65",
+  "predicted_answer": "65",
+  "normalized_predicted": "65",
+  "normalized_expected": "65",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 20.079334020614624,
+  "iterations": 1,
+  "verification": "The solution provided is thorough and logically consistent. Let's verify each step to ensure mathematical correctness and completeness.\n\n### Step 1: Sum of Interior Angles\nThe sum of the interior angl"
+}

@@ -1,0 +1,13 @@
+{
+  "problem_id": "2705",
+  "subfield": "Geometry",
+  "expected_answer": "48",
+  "predicted_answer": "18",
+  "normalized_predicted": "18",
+  "normalized_expected": "48",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 83.76156616210938,
+  "iterations": 4,
+  "verification": "VERIFICATION: NEEDS_REVISION\n\nThe provided solution attempts to solve the problem by analyzing the symmetry and angles within the trapezoid \\(ARML\\), but it lacks clarity and precision in several key "
+}

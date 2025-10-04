@@ -1,0 +1,13 @@
+{
+  "problem_id": "2258",
+  "subfield": "Algebra",
+  "expected_answer": "$2RC+R+C$",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "2rc+r+c",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 12.651560068130493,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

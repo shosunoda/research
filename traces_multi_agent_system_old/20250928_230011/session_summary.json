@@ -1,0 +1,64 @@
+{
+  "session_id": "20250928_230011",
+  "timestamp": "2025-09-28T23:01:06.779716",
+  "results": {
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 3,
+    "average_confidence": 0.0,
+    "average_time": 18.580201307932537,
+    "average_iterations": 0.0,
+    "subfield_stats": {
+      "Combinatorics": {
+        "correct": 0,
+        "total": 2
+      },
+      "Number Theory": {
+        "correct": 0,
+        "total": 1
+      }
+    },
+    "detailed_results": [
+      {
+        "problem_id": "1724",
+        "subfield": "Combinatorics",
+        "expected_answer": "2",
+        "predicted_answer": "ERROR",
+        "normalized_predicted": "ERROR",
+        "normalized_expected": "2",
+        "is_correct": false,
+        "confidence": 0.0,
+        "solve_time": 22.498965978622437,
+        "iterations": 0,
+        "verification": "Error: '1,2,3'"
+      },
+      {
+        "problem_id": "1737",
+        "subfield": "Number Theory",
+        "expected_answer": "$(6,3),(9,3),(9,5),(54,5)$",
+        "predicted_answer": "ERROR",
+        "normalized_predicted": "ERROR",
+        "normalized_expected": "(6,3),(9,3),(9,5),(54,5)",
+        "is_correct": false,
+        "confidence": 0.0,
+        "solve_time": 13.65561294555664,
+        "iterations": 0,
+        "verification": "Error: '1,2,3'"
+      },
+      {
+        "problem_id": "1750",
+        "subfield": "Combinatorics",
+        "expected_answer": "$1003$",
+        "predicted_answer": "ERROR",
+        "normalized_predicted": "ERROR",
+        "normalized_expected": "1003",
+        "is_correct": false,
+        "confidence": 0.0,
+        "solve_time": 19.58602499961853,
+        "iterations": 0,
+        "verification": "Error: '1,2,3'"
+      }
+    ]
+  },
+  "total_events": 39
+}

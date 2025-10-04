@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "0",
+  "normalized_predicted": "0",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.4,
+  "solve_time": 97.12516188621521,
+  "iterations": 4,
+  "verification": "The solution provided outlines a strategy for placing 2500 kings on a \\(100 \\times 100\\) chessboard under the given constraints. Let's verify the solution step by step:\n\n### Verification of the Soluti"
+}

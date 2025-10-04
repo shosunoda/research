@@ -1,0 +1,13 @@
+{
+  "problem_id": "1750",
+  "subfield": "Combinatorics",
+  "expected_answer": "$1003$",
+  "predicted_answer": "1003",
+  "normalized_predicted": "1003",
+  "normalized_expected": "1003",
+  "is_correct": true,
+  "confidence": 0.4,
+  "solve_time": 75.80081796646118,
+  "iterations": 4,
+  "verification": "To verify the solution provided for the problem, we will follow the verification framework step-by-step:\n\n1. **LOGICAL STRUCTURE ANALYSIS:**\n   - The approach of using a fan-like structure by fixing o"
+}

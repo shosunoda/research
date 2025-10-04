@@ -1,0 +1,13 @@
+{
+  "problem_id": "1724",
+  "subfield": "Combinatorics",
+  "expected_answer": "2",
+  "predicted_answer": "The number of \\(50 \\times 50\\) Latin squares.",
+  "normalized_predicted": "the number of \\(50 \\times 50\\) latin squares.",
+  "normalized_expected": "2",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 44.386358976364136,
+  "iterations": 3,
+  "verification": "The solution provided is a well-structured approach to solving the problem of placing 2500 kings on a \\(100 \\times 100\\) chessboard under the given constraints. Let's verify the solution step by step:"
+}

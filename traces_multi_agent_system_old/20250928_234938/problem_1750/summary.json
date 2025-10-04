@@ -1,0 +1,13 @@
+{
+  "problem_id": "1750",
+  "subfield": "Combinatorics",
+  "expected_answer": "$1003$",
+  "predicted_answer": "1003",
+  "normalized_predicted": "1003",
+  "normalized_expected": "1003",
+  "is_correct": true,
+  "confidence": 0.4,
+  "solve_time": 69.29588508605957,
+  "iterations": 4,
+  "verification": "**VERIFICATION: NEEDS_REVISION**\n\nUpon reviewing the solution, several issues and logical gaps have been identified that need addressing to ensure the solution meets the rigorous standards of an olymp"
+}

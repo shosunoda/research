@@ -1,0 +1,13 @@
+{
+  "problem_id": "2037",
+  "subfield": "Combinatorics",
+  "expected_answer": "100",
+  "predicted_answer": "100",
+  "normalized_predicted": "100",
+  "normalized_expected": "100",
+  "is_correct": true,
+  "confidence": 0.9,
+  "solve_time": 89.92385792732239,
+  "iterations": 4,
+  "verification": "The solution provided attempts to determine the maximum number of knights Horst can place on a \\(20 \\times 20\\) chessboard such that no two knights attack each other, despite Queenie's attempts to blo"
+}

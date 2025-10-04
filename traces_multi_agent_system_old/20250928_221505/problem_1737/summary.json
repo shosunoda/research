@@ -1,0 +1,13 @@
+{
+  "problem_id": "1737",
+  "subfield": "Number Theory",
+  "expected_answer": "$(6,3),(9,3),(9,5),(54,5)$",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "(6,3),(9,3),(9,5),(54,5)",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 21.041450023651123,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}

@@ -1,0 +1,13 @@
+{
+  "problem_id": "1766",
+  "subfield": "Number Theory",
+  "expected_answer": "$(0,2),(0,-2),(4,23),(4,-23)$",
+  "predicted_answer": "(0, 2)",
+  "normalized_predicted": "(0, 2)",
+  "normalized_expected": "(0,2),(0,-2),(4,23),(4,-23)",
+  "is_correct": false,
+  "confidence": 0.9,
+  "solve_time": 60.372647762298584,
+  "iterations": 3,
+  "verification": "The solution provided is mostly correct, but let's verify it step-by-step to ensure completeness and correctness.\n\n### Step 1: Small Values of \\(x\\)\n\nThe solution correctly checks small values of \\(x\\"
+}

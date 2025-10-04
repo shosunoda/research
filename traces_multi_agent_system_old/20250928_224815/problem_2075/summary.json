@@ -1,0 +1,13 @@
+{
+  "problem_id": "2075",
+  "subfield": "Number Theory",
+  "expected_answer": "$f(n)=n$",
+  "predicted_answer": "ERROR",
+  "normalized_predicted": "ERROR",
+  "normalized_expected": "f(n)=n",
+  "is_correct": false,
+  "confidence": 0.0,
+  "solve_time": 12.988615036010742,
+  "iterations": 0,
+  "verification": "Error: '1,2,3'"
+}
